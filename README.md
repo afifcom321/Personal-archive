@@ -1,4 +1,4 @@
-# ◈ AFIF SAKTI WIDIALUKMAN — PERSONAL ARCHIVE
+# ◈ AFIF SAKTI WIDIALUKMAN — PERSONAL ARCHIVE.
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=180&section=header&text=AFIF%20SAKTI%20WIDIALUKMAN&fontSize=36&fontColor=FFFFFF&fontAlignY=42&desc=Personal%20Archive%20%E2%80%A2%20Learning%20%E2%80%A2%20Building%20%E2%80%A2%20Documenting&descSize=14&descAlignY=70&animation=fadeIn" width="100%" alt="Afif Sakti Widialukman - Personal Archive Banner"/>
